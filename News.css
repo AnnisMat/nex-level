@@ -1,0 +1,103 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-image: url('Event/istockphoto-1447838825-640x640.jpg'); /* เปลี่ยนที่อยู่ให้ตรงกับไฟล์ภาพที่คุณใช้ */
+    background-size: cover; /* ให้ภาพพื้นหลังครอบคลุมเต็มหน้าจอ */
+    background-position: center; /* จัดให้อยู่ตรงกลาง */
+    background-attachment: fixed; /* พื้นหลังจะไม่เลื่อนเมื่อเลื่อนหน้า */
+    background-repeat: no-repeat; /* ไม่ให้ภาพซ้ำ */
+    color: white; /* เปลี่ยนสีตัวอักษรให้เห็นชัด */
+}
+.navbar {
+    background-color: rgba(5, 5, 5, 0.7); /* พื้นหลังเมนูโปร่งแสง */
+    padding: 5px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.navbar a {
+    color: rgb(255, 255, 255);
+    padding: 14px 20px;
+    font-weight: bold;
+    text-decoration: none;
+    text-align: center;
+}
+.navbar .logo img {
+    height: 45px; /* ปรับขนาดของโลโก้ตามต้องการ */
+    border-radius: 30px; /* ให้��ล��ก้เป็นวงกลม */
+}
+.navbar .logo span {
+    background: linear-gradient(70deg, #e9d418, #49f0e2);
+    background-clip: text;
+    color: transparent;
+    font-weight: bold;
+    font-size: 30px;
+    text-decoration: none;
+    text-align: center;
+}
+.navbar a:hover {
+    background-color: rgba(106, 163, 248, 0.3);
+    color: rgb(247, 191, 37);
+}
+h1 {
+    text-align: center;
+    color: #E7CF27;
+    text-shadow: 0 0 10px #4b4b49, 0 0 20px #4b4a48, 0 0 30px #1a1917;
+}
+
+/* ตั้งค่าพื้นฐาน */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #ffffff;
+    color: #ffffff;
+}
+
+/* จัดการคอนเทนเนอร์ของข่าวสาร */
+.news-container {
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+    gap: 20px;
+}
+
+/* คอลัมน์สำหรับแต่ละกลุ่มข่าว */
+.news-column {
+    width: 45%; /* กำหนดให้คอลัมน์มีความกว้างครึ่งหนึ่งของพื้นที่ */
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+/* การ์ดข่าว */
+.news-card {
+    background-color: #000000;
+    padding: 15px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s;
+}
+
+.news-card:hover {
+    transform: translateY(-5px); /* ขยับขึ้นเมื่อมีการโฮเวอร์ */
+}
+
+.news-card h2 {
+    font-size: 24px;
+    color: #e8c742;
+    margin-bottom: 10px;
+}
+
+.news-card p {
+    font-size: 16px;
+    color: #ffffff;
+    line-height: 1.6;
+}
+
+.news-card img {
+    width: 100%; /* ให้รูปภาพเต็มความกว้างของการ์ด */
+    height: auto; /* ปรับขนาดอัตโนมัติตามสัดส่วน */
+    border-radius: 8px 8px 0 0; /* ทำมุมโค้งเฉพาะด้านบน */
+    margin-bottom: 10px; /* เพิ่มช่องว่างระหว่างรูปภาพและเนื้อหาข่าว */
+}
+

@@ -1,0 +1,140 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-image: url('Event/istockphoto-1447838825-640x640.jpg'); /* เปลี่ยนที่อยู่ให้ตรงกับไฟล์ภาพที่คุณใช้ */
+    background-size: cover; /* ให้ภาพพื้นหลังครอบคลุมเต็มหน้าจอ */
+    background-position: center; /* จัดให้อยู่ตรงกลาง */
+    background-attachment: fixed; /* พื้นหลังจะไม่เลื่อนเมื่อเลื่อนหน้า */
+    background-repeat: no-repeat; /* ไม่ให้ภาพซ้ำ */
+    color: white; /* เปลี่ยนสีตัวอักษรให้เห็นชัด */
+}
+.navbar {
+    background-color: rgba(5, 5, 5, 0.7); /* พื้นหลังเมนูโปร่งแสง */
+    padding: 5px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.navbar a {
+    color: rgb(255, 255, 255);
+    padding: 14px 20px;
+    font-weight: bold;
+    text-decoration: none;
+    text-align: center;
+}
+.navbar .logo img {
+    height: 45px; /* ปรับขนาดของโลโก้ตามต้องการ */
+    border-radius: 30px; /* ให้��ล��ก้เป็นวงกลม */
+}
+.navbar .logo span {
+    background: linear-gradient(70deg, #e9d418, #49f0e2);
+    background-clip: text;
+    color: transparent;
+    font-weight: bold;
+    font-size: 30px;
+    text-decoration: none;
+    text-align: center;
+}
+.navbar a:hover {
+    background-color: rgba(106, 163, 248, 0.3);
+    color: rgb(247, 191, 37);
+}
+
+
+/* สไลเดอร์ */
+.slider {
+    position: relative;
+    max-width: 80%; /* กำหนดความกว้างสูงสุดของสไลเดอร์ */
+    margin: auto; /* จัดกลาง */
+    overflow: hidden; /* ซ่อนส่วนเกิน */
+}
+
+.slides {
+    display: flex; /* แสดงสไลด์ในแนวนอน */
+    transition: transform 1s ease; /* การเคลื่อนไหวของสไลด์ */
+}
+
+.slide {
+    min-width: 100%; /* ทำให้แต่ละสไลด์มีความกว้างเต็มที่ */
+    box-sizing: border-box; /* กำหนดให้มีขนาดที่แน่นอน */
+}
+
+.slide img {
+    width: 100%; /* ให้รูปภาพเต็มความกว้าง */
+    border-radius: 15px; /* มุมมนสำหรับภาพ */
+}
+
+/* ปุ่มควบคุม */
+.prev, .next {
+    cursor: pointer;
+    position: absolute;
+    top: 50%;
+    width: auto;
+    padding: 16px;
+    color: white;
+    background-color: rgba(0, 0, 0, 0.5);
+    border: none;
+    border-radius: 3px;
+    user-select: none;
+    transform: translateY(-50%);
+}
+
+.next {
+    right: 0; /* ด้านขวาของสไลเดอร์ */
+}
+
+.prev {
+    left: 0; /* ด้านซ้ายของสไลเดอร์ */
+}
+h1 {
+    text-align: center;
+    color: #e8c742;
+    text-shadow: 0 0 10px #0a0a08, 0 0 20px #666664, 0 0 30px #eed51b;
+}
+.character-container {
+    display: flex;
+    justify-content: space-between; /* ให้มีช่องว่างระหว่างการ์ดแต่ละใบ */
+    flex-wrap: nowrap; /* ป้องกันการ์ดเลื่อนลงแถวถัดไป */
+}
+
+.image-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); /* สร้าง 3 คอลัมน์ */
+    grid-gap: 10px; /* ช่องว่างระหว่างภาพ */
+    max-width: 800px; /* กำหนดขนาดความกว้างสูงสุด */
+    margin: 0 auto; /* จัดให้อยู่ตรงกลาง */
+    padding: 40px;
+}
+
+.image-grid img {
+    width: 100%;
+    height: auto;
+    border-radius: 8px; /* เพิ่มขอบมุมโค้ง */
+    object-fit: cover;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    color: white;
+    background-color: #1a1a1a; /* ตั้งค่าสีพื้นหลังสำหรับส่วนที่ไม่มีพื้นหลังรูปภาพ */
+}
+
+/* ตั้งค่าพื้นหลังเฉพาะในส่วน header */
+.header {
+    background-image: url('Event/abstract-black-triangular-background-with-gold-lines-free-vector.jpg');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+    padding: 40px; /* เพิ่มระยะห่าง */
+    text-align: center;
+}
+
+h1 {
+    margin: 0;
+    font-size: 36px;
+    text-shadow: 0 0 5px #000;
+}

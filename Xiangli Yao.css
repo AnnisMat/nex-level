@@ -1,0 +1,89 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-image: url('Event/abstract-black-triangular-background-with-gold-lines-free-vector.jpg'); /* เปลี่ยนที่อยู่ให้ตรงกับไฟล์ภาพที่คุณใช้ */
+    background-size: cover; /* ให้ภาพพื้นหลังครอบคลุมเต็มหน้าจอ */
+    background-position: center; /* จัดให้อยู่ตรงกลาง */
+    background-attachment: fixed; /* พื้นหลังจะไม่เลื่อนเมื่อเลื่อนหน้า */
+    background-repeat: no-repeat; /* ไม่ให้ภาพซ้ำ */
+    color: white; /* เปลี่ยนสีตัวอักษรให้เห็นชัด */
+}
+.navbar {
+    background-color: rgba(5, 5, 5, 0.7); /* พื้นหลังเมนูโปร่งแสง */
+    padding: 5px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.navbar a {
+    color: rgb(48, 82, 85);
+    padding: 14px 20px;
+    font-weight: bold;
+    text-decoration: none;
+    text-align: center;
+}
+.navbar .logo img {
+    height: 45px; /* ปรับขนาดของโลโก้ตามต้องการ */
+    border-radius: 30px; /* ให้��ล��ก้เป็นวงกลม */
+}
+.navbar .logo span {
+    background: linear-gradient(70deg, #e9d418, #49f0e2);
+    background-clip: text;
+    color: transparent;
+    font-weight: bold;
+    font-size: 30px;
+    text-decoration: none;
+    text-align: center;
+}
+.navbar a:hover {
+    background-color: rgba(106, 163, 248, 0.3);
+    color: rgb(247, 191, 37);
+}
+
+.character-details {
+    max-width: 800px;
+    margin: 80px auto 20px;
+    background-color: rgb(51, 96, 102);
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    padding: 20px;
+    text-align: center;
+}
+.character-details img {
+    width: 100%;
+    max-width: 400px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+}
+.character-name {
+    font-size: 2em;
+    margin-bottom: 20px;
+}
+.character-section {
+    margin-bottom: 30px;
+}
+.character-weapon, .character-team {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); /* สร้าง 4 คอลัมน์ */
+    gap: 20px; /* ช่องว่างระหว่างรายการ */
+}
+.weapon-item, .team-item {
+    background-color: rgb(38, 60, 61);
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    padding: 10px;
+    text-align: center;
+}
+.weapon-item img, .team-item img {
+    width: 100%; /* ทำให้ภาพเต็มขนาดของช่อง */
+    border-radius: 8px;
+    margin-bottom: 10px;
+}
+.weapon-item p, .team-item p {
+    font-size: 0.9em;
+    color: #666;
+}
+.character-team {
+    grid-template-columns: repeat(3, 1fr); /* สร้าง 3 คอลัมน์ */
+}

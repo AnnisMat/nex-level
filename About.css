@@ -1,0 +1,85 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-image: url('Event/istockphoto-1447838825-640x640.jpg'); /* เปลี่ยนที่อยู่ให้ตรงกับไฟล์ภาพที่คุณใช้ */
+    background-size: cover; /* ให้ภาพพื้นหลังครอบคลุมเต็มหน้าจอ */
+    background-position: center; /* จัดให้อยู่ตรงกลาง */
+    background-attachment: fixed; /* พื้นหลังจะไม่เลื่อนเมื่อเลื่อนหน้า */
+    background-repeat: no-repeat; /* ไม่ให้ภาพซ้ำ */
+    color: white; /* เปลี่ยนสีตัวอักษรให้เห็นชัด */
+}
+.navbar {
+    background-color: rgba(5, 5, 5, 0.7); /* พื้นหลังเมนูโปร่งแสง */
+    padding: 5px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.navbar a {
+    color: rgb(255, 255, 255);
+    padding: 14px 20px;
+    font-weight: bold;
+    text-decoration: none;
+    text-align: center;
+}
+.navbar .logo img {
+    height: 45px; /* ปรับขนาดของโลโก้ตามต้องการ */
+    border-radius: 30px; /* ให้��ล��ก้เป็นวงกลม */
+}
+.navbar .logo span {
+    background: linear-gradient(70deg, #e9d418, #49f0e2);
+    background-clip: text;
+    color: transparent;
+    font-weight: bold;
+    font-size: 40px;
+    text-decoration: none;
+    text-align: center;
+}
+.navbar a:hover {
+    background-color: rgba(106, 163, 248, 0.3);
+    color: rgb(247, 191, 37);
+}
+.content {
+    padding: 40px;
+    max-width: 100%; /* กำหนดความกว้างสูงสุดของเนื้อหา */
+    margin: auto; /* จัดกลาง */
+    background-color: rgba(0, 0, 0, 0.7); /* พื้นหลังสำหรับเนื้อหา */
+    max-width: 2000px;
+    border-radius: 10px; /* มุมมนสำหรับกล่องเนื้อหา */
+    padding: 40px;
+}
+
+h1, h2 {
+    color: #e2df19; /* สีทองสำหรับหัวเรื่อง */
+    text-align: center;
+}
+
+p {
+    color: #ffffff; /* สีขา��สำหรับข้อความ */
+    font-size: 25px;
+}
+.gallery {
+    display: flex;                      /* ใช้ Flexbox เพื่อจัดเรียง */
+    justify-content: center;            /* จัดกลางในแนวนอน */
+    margin: 20px 0;                    /* ระยะห่างด้านบนและล่าง */
+}
+
+.gallery-item {
+    margin: 0 10px;                    /* ระยะห่างระหว่างช่อง */
+}
+
+.gallery-item img {
+    width: 100px;                      /* ขนาดรูปภาพ */
+    height: auto;                      /* ให้ความสูงปรับตามอัตราส่วน */
+    border-radius: 5px;               /* มุมโค้ง */
+    box-shadow: 0 0 5px rgba(0,0,0,0.2); /* เงา */
+}
+
+.content-wrapper {
+    max-width: 600px; /* กำหนดความกว้างสูงสุด */
+    margin: 0 auto; /* จัดกลางแนวนอน */
+    text-align: center; /* จัดเนื้อหาให้อยู่ตรงกลาง */
+    padding: 20px; /* เพิ่มช่องว่างรอบเนื้อหา */
+}
+

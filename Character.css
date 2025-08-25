@@ -1,0 +1,126 @@
+/* ตั้งค่าพื้นฐาน */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-image: url('Event/istockphoto-1447838825-640x640.jpg');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+    color: white;
+}
+
+/* Navbar */
+.navbar {
+    background-color: rgba(5, 5, 5, 0.7);
+    padding: 5px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.navbar a {
+    color: rgb(255, 255, 255);
+    padding: 14px 20px;
+    font-weight: bold;
+    text-decoration: none;
+    text-align: center;
+}
+
+.navbar .logo img {
+    height: 45px;
+    border-radius: 30px;
+}
+
+.navbar .logo span {
+    background: linear-gradient(70deg, #e9d418, #49f0e2);
+    background-clip: text;
+    color: transparent;
+    font-weight: bold;
+    font-size: 30px;
+    text-decoration: none;
+    text-align: center;
+}
+
+.navbar a:hover {
+    background-color: rgba(232, 199, 66, 0.3);
+    color: rgb(247, 191, 37);
+}
+
+/* สีทองสำหรับหัวเรื่อง */
+h1 {
+    text-align: center;
+    color: #e6ce1b;
+    text-shadow: 0 0 10px #525150, 0 0 20px #242423, 0 0 30px #eed51b;
+}
+
+/* Container ของการ์ด */
+.character-container {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: nowrap; /* ให้การ์ดเลื่อนลงแถวถัดไปเมื่อพื้นที่ไม่พอ */
+    gap: 10px;
+    padding: 10px;
+    max-width: 2000px; /* จำกัดความกว้างสูงสุด */
+    margin: 0 auto; /* ให้อยู่ตรงกลาง */
+}
+
+
+.character-card {
+    background-color: rgb(30, 36, 35);
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(233, 230, 230, 0.1);
+    margin: 15px;
+    padding: 20px;
+    width: calc(25% - 30px); /* แบ่งพื้นที่หน้าจอเป็น 4 ส่วน โดยลบระยะห่างเพื่อปรับให้พอดี */
+    text-align: center;
+    
+}
+
+.character-card img {
+    width: 100%;
+    border-radius: 8px;
+}
+
+.character-name {
+    font-size: 1.5em;
+    margin: 15px 0;
+}
+
+.character-bio {
+    font-size: 1em;
+    color: #666;
+}
+
+/* ปุ่ม */
+.info-button {
+    background-color: #e8c742;
+    color: rgb(13, 14, 13);
+    border: none;
+    border-radius: 5px;
+    padding: 10px 15px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.info-button:hover {
+    background-color: rgba(106, 163, 248, 0.3);
+}
+
+/* Media Queries สำหรับหน้าจอขนาดเล็ก */
+@media (max-width: 768px) {
+    .navbar {
+        flex-direction: column; /* ให้ navbar เรียงในแนวตั้ง */
+        align-items: flex-start;
+    }
+
+    .character-container {
+        flex-direction: column; /* การ์ดเรียงในแนวตั้ง */
+    }
+
+    .character-card {
+        width: 90%; /* ลดขนาดการ์ดลง */
+        margin: 10px auto; /* จัดให้อยู่กลาง */
+    }
+}

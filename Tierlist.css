@@ -1,0 +1,156 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #1c1c1c;
+    color: white;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+}
+
+.page-title {
+    font-size: 36px;
+    color: #ffd700;
+    margin: 20px 0;
+}
+
+.tier-list {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+}
+
+.tier-section {
+    margin-bottom: 40px;
+    width: 100%;
+}
+
+.tier-title {
+    font-size: 28px;
+    margin: 10px 0;
+}
+
+.s-tier {
+    color: #ff4d4d;
+}
+
+.a-tier {
+    color: #4da6ff;
+}
+
+.b-tier {
+    color: #ffd24d;
+}
+
+.tier-cards {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+.character-card {
+    background-color: rgba(255, 255, 255, 0.1);
+    border-radius: 10px;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.3);
+    width: 150px;
+    padding: 15px;
+    text-align: center;
+    transition: transform 0.3s;
+}
+
+.character-card:hover {
+    transform: scale(1.05);
+}
+
+.character-card img {
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+}
+
+.character-name {
+    font-size: 18px;
+    margin-top: 10px;
+    font-weight: bold;
+    color: #ffd700;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-image: url('Event/istockphoto-1447838825-640x640.jpg'); /* เปลี่ยนที่อยู่ให้ตรงกับไฟล์ภาพที่คุณใช้ */
+    background-size: cover; /* ให้ภาพพื้นหลังครอบคลุมเต็มหน้าจอ */
+    background-position: center; /* จัดให้อยู่ตรงกลาง */
+    background-attachment: fixed; /* พื้นหลังจะไม่เลื่อนเมื่อเลื่อนหน้า */
+    background-repeat: no-repeat; /* ไม่ให้ภาพซ้ำ */
+    color: white; /* เปลี่ยนสีตัวอักษรให้เห็นชัด */
+}
+.navbar {
+    background-color: rgba(5, 5, 5, 0.7); /* พื้นหลังเมนูโปร่งแสง */
+    padding: 5px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.navbar a {
+    color: rgb(255, 255, 255);
+    padding: 14px 20px;
+    font-weight: bold;
+    text-decoration: none;
+    text-align: center;
+}
+.navbar .logo img {
+    height: 45px; /* ปรับขนาดของโลโก้ตามต้องการ */
+    border-radius: 30px; /* ให้��ล��ก้เป็นวงกลม */
+}
+.navbar .logo span {
+    background: linear-gradient(70deg, #e9d418, #49f0e2);
+    background-clip: text;
+    color: transparent;
+    font-weight: bold;
+    font-size: 30px;
+    text-decoration: none;
+    text-align: center;
+}
+.navbar a:hover {
+    background-color: rgba(106, 163, 248, 0.3);
+    color: rgb(247, 191, 37);
+}
+
+.tier-cards {
+    display: flex;        /* ใช้ Flexbox */
+    flex-wrap: wrap;     /* ทำให้การ์ดเลื่อนลงไปเมื่อเต็มแถว */
+    gap: 20px;           /* ระยะห่างระหว่างการ์ด */
+}
+
+.character-card {
+    flex: 0 1 calc(20% - 20px); /* เปลี่ยนให้แสดง 4 คอลัมน์ */
+    box-sizing: border-box; /* รวม padding และ margin ในการคำนวณความกว้าง */
+    border: 1px solid #ccc; /* เพิ่มเส้นขอบ */
+    padding: 5px;         /* เพิ่ม padding รอบ ๆ การ์ด */
+    text-align: center;    /* จัดตำแหน่งข้อความกลาง */
+}
+
+.character-card img {
+    max-width: 50%;       /* ทำให้ภาพไม่เกินขนาดของการ์ด */
+    height: auto;          /* รักษาสัดส่วนภาพ */
+}
+
+.card-content {
+    display: flex;          /* ใช้ flexbox เพื่อจัดภาพและข้อมูลในคอลัมน์เดียวกัน */
+    flex-direction: column; /* จัดเรียงในแนวตั้ง */
+    align-items: center;    /* จัดกึ่งกลางในแนวนอน */
+}
+
+.card-content img {
+    width: 70%;          /* กำหนดให้รูปภาพมีความกว้าง 100% ของการ์ด */
+    height: auto;         /* รักษาสัดส่วน */
+    max-height: 200px;    /* ความสูงสูงสุด */
+    object-fit: cover;    /* ให้ภาพถูกครอบตัด */
+}
+
+.character-info {
+    margin-top: 10px;     /* เว้นระยะห่างระหว่างรูปภาพและข้อมูล */
+}
