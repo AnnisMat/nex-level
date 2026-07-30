@@ -3,7 +3,7 @@ body {
     font-family: Arial, sans-serif;
     margin: 0;
     padding: 0;
-    background-image: url('Event/istockphoto-1447838825-640x640.jpg');
+    background-image: url('../images/events/istockphoto-1447838825-640x640.jpg');
     background-size: cover;
     background-position: center;
     background-attachment: fixed;

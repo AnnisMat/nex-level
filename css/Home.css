@@ -2,7 +2,7 @@ body {
     font-family: Arial, sans-serif;
     margin: 0;
     padding: 0;
-    background-image: url('Event/istockphoto-1447838825-640x640.jpg'); /* เปลี่ยนที่อยู่ให้ตรงกับไฟล์ภาพที่คุณใช้ */
+    background-image: url('../images/events/istockphoto-1447838825-640x640.jpg'); /* เปลี่ยนที่อยู่ให้ตรงกับไฟล์ภาพที่คุณใช้ */
     background-size: cover; /* ให้ภาพพื้นหลังครอบคลุมเต็มหน้าจอ */
     background-position: center; /* จัดให้อยู่ตรงกลาง */
     background-attachment: fixed; /* พื้นหลังจะไม่เลื่อนเมื่อเลื่อนหน้า */
@@ -124,7 +124,7 @@ body {
 
 /* ตั้งค่าพื้นหลังเฉพาะในส่วน header */
 .header {
-    background-image: url('Event/abstract-black-triangular-background-with-gold-lines-free-vector.jpg');
+    background-image: url('../images/events/abstract-black-triangular-background-with-gold-lines-free-vector.jpg');
     background-size: cover;
     background-position: center;
     background-attachment: fixed;

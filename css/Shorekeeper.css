@@ -2,7 +2,7 @@ body {
     font-family: Arial, sans-serif;
     margin: 0;
     padding: 0;
-    background-image: url('Event/abstract-black-triangular-background-with-gold-lines-free-vector.jpg'); /* เปลี่ยนที่อยู่ให้ตรงกับไฟล์ภาพที่คุณใช้ */
+    background-image: url('../images/events/abstract-black-triangular-background-with-gold-lines-free-vector.jpg'); /* เปลี่ยนที่อยู่ให้ตรงกับไฟล์ภาพที่คุณใช้ */
     background-size: cover; /* ให้ภาพพื้นหลังครอบคลุมเต็มหน้าจอ */
     background-position: center; /* จัดให้อยู่ตรงกลาง */
     background-attachment: fixed; /* พื้นหลังจะไม่เลื่อนเมื่อเลื่อนหน้า */
@@ -17,7 +17,7 @@ body {
     align-items: center;
 }
 .navbar a {
-    color: rgb(48, 82, 85);
+    color: rgb(255, 255, 255);
     padding: 14px 20px;
     font-weight: bold;
     text-decoration: none;
@@ -44,7 +44,7 @@ body {
 .character-details {
     max-width: 800px;
     margin: 80px auto 20px;
-    background-color: rgb(51, 96, 102);
+    background-color: rgb(17, 17, 17);
     border-radius: 8px;
     box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
     padding: 20px;
@@ -69,7 +69,7 @@ body {
     gap: 20px; /* ช่องว่างระหว่างรายการ */
 }
 .weapon-item, .team-item {
-    background-color: rgb(38, 60, 61);
+    background-color: white;
     border-radius: 8px;
     box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
     padding: 10px;

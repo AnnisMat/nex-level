@@ -1,0 +1,25 @@
+# OS Generated Files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor & IDE Configs
+.vscode/
+.idea/
+.qodo/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
+
+# Non-web files / Java compiled binaries & sources
+java_files/
+*.class
+
+# Logs & Temporary Files
+*.log
+*.tmp
+*.bak
+node_modules/
+.env
