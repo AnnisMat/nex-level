@@ -1,21 +1,26 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="th">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Simple Webpage with Logo and Right-Aligned Menu</title>
+    <title>Home - Nex Level</title>
     <link rel="stylesheet" href="../css/Home.css">
+
+    <meta name="description" content="หน้าแรกของเว็บไซต์ Nex Level Wuthering Waves">
+    <link rel="icon" type="image/png" href="../images/events/Screenshot 2024-10-31 135124-Photoroom.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Kanit:wght@500;600;700&family=Prompt:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 </head>
 
 <body>
 
     <div class="navbar">
         <div class="logo">
-            <a href="../index.html"> <!-- เปลี่ยนที่อยู่นี้ให้เป็นลิงก์ที่ต้องการ -->
-            <img src="../images/events/Screenshot 2024-10-31 135124-Photoroom.png" alt="Nex">
+            <a href="../index.html">
+                <img src="../images/events/Screenshot 2024-10-31 135124-Photoroom.png" alt="Nex">
             </a>
             <span>Nex Level</span>
-            
         </div>
         
         <div>
@@ -45,8 +50,16 @@
                 <img src="../images/characters/GYuWsOoXkAAiRtR.jpg" alt="Slide 3">
             </div>
         </div>
-        <button class="prev" onclick="changeSlide(-1)">&#10094;</button>
-        <button class="next" onclick="changeSlide(1)">&#10095;</button>
+        <button class="prev" onclick="changeSlide(-1)" aria-label="Previous Slide">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#ffcc00" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="15 18 9 12 15 6"></polyline>
+            </svg>
+        </button>
+        <button class="next" onclick="changeSlide(1)" aria-label="Next Slide">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#ffcc00" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="9 18 15 12 9 6"></polyline>
+            </svg>
+        </button>
     </div>
 </div>
     
@@ -86,6 +99,19 @@
         <h1>.........................</h1>
     </div>
 
+
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-logo">
+                <img src="../images/events/Screenshot 2024-10-31 135124-Photoroom.png" alt="Nex Level Logo">
+                <span>Nex Level</span>
+            </div>
+            <p class="footer-disclaimer">Nex Level - Fan-made Wuthering Waves Wiki & Guide. Not affiliated with Kuro Games.</p>
+            <p class="footer-copyright">&copy; 2026 Nex Level. All rights reserved.</p>
+        </div>
+    </footer>
 
 </body>
 </html>
